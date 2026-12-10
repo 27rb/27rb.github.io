@@ -108,7 +108,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hero__tag span { padding: 6px 14px; border-radius: 980px; font-size: 13px; background: rgba(0,0,0,.45); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: #fff; white-space: nowrap; }
 
 /* Passions : section collante avec fondu entre les images */
-.passions { position: relative; height: 420vh; background: #000; color: #f5f5f7; }
+.passions { position: relative; height: 500vh; background: #000; color: #f5f5f7; }
 .passions__sticky { position: sticky; top: 48px; height: calc(100vh - 48px); display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 5vw; width: min(1260px, 92vw); margin: 0 auto; }
 .passions__texts { position: relative; height: 340px; }
 .ptext { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; opacity: 0; transform: translateY(30px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
@@ -622,7 +622,7 @@ html.booting { overflow: hidden; background: #000; }
 @keyframes mood-hue { to { background-position: 300% 50%; } }
 [data-mood=voyage] .passions, [data-mood=voyage] .dests { background: linear-gradient(120deg, #1b0b2e, #0b2a3a, #2b0b1a, #0b2e22, #2e1f05, #1b0b2e); background-size: 300% 300%; animation: mood-hue 14s linear infinite; }
 [data-mood=voyage] .gnav { background: rgba(27,11,46,.82); }
-[data-mood=voyage] .gnav__logo i, [data-mood=voyage] .passions__dots i.on { background: linear-gradient(90deg, #ff375f, #ff9f0a, #ffd60a, #30d158, #5ac8fa, #bf5af2); }
+[data-mood=voyage] .gnav__logo i { background: linear-gradient(90deg, #ff375f, #ff9f0a, #ffd60a, #30d158, #5ac8fa, #bf5af2); }
 [data-mood=voyage] .passions .label { background: linear-gradient(90deg, #ff375f, #ff9f0a, #ffd60a, #30d158, #5ac8fa, #bf5af2); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* A3P : tout passe en bleu foncé, comme le logo de l'association */

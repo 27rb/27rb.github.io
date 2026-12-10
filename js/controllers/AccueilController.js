@@ -18,9 +18,15 @@ export class AccueilController {
     const sec = $(".passions");
     if (!sec || reduced) return;
     const texts = $$(".ptext", sec), medias = $$(".pmedia", sec), dots = $$(".passions__dots i", sec);
+    // Le 1er et le dernier panneau se voient déjà en arrivant et en quittant la section :
+    // on donne plus de défilement aux panneaux du milieu pour que chacun reste à l'écran aussi longtemps.
+    const poids = texts.map((_, k) => (k === 0 || k === texts.length - 1) ? 1 : 1.6);
+    const total = poids.reduce((a, b) => a + b, 0);
+    const seuils = poids.map((_, k) => poids.slice(0, k + 1).reduce((a, b) => a + b, 0) / total);
     let cur = -1;
     onScroll(() => {
-      const i = Math.min(texts.length - 1, Math.floor(progress(sec) * texts.length * .999));
+      const p = progress(sec) * .999;
+      const i = seuils.findIndex(s => p < s);
       if (i === cur) return;
       cur = i;
       [texts, medias, dots].forEach(list => list.forEach((el, k) => el.classList.toggle("on", k === i)));
