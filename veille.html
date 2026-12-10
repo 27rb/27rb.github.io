@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille · Farba Niang</title>
+  <meta name="claude:search" content="Page Veille technologique du portfolio : l'IA et la technologie dans le sport de haut niveau. Un fil d'articles collectés et triés automatiquement chaque jour, filtrable par thème (arbitrage, performance, santé, spectateurs), avec la méthode, les limites et les sources.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f56300'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="veille">
+  <header id="gnav"></header>
+  <div class="lnav"><div class="wrap lnav__in"><span class="lnav__title">Veille</span><ul class="lnav__links"><li><a href="#sujet">Le sujet</a></li><li><a href="#themes">Ce que j'en retiens</a></li><li><a href="#fil">Articles</a></li><li><a href="#methode">Méthode</a></li><li><a href="#limites">Limites et sources</a></li></ul></div></div>
+  <main>
+    <section class="page-hero sec--light">
+      <div class="wrap fade">
+        <span class="label">Veille technologique</span>
+        <h1 class="headline">L'IA dans le sport<br>de haut niveau.</h1>
+        <p class="lead">Comment l'intelligence artificielle et la technologie transforment l'arbitrage, la performance, la santé des athlètes et l'expérience des spectateurs.</p>
+        <p class="vstatus"><i></i><span id="updated">Veille automatique</span></p>
+      </div>
+    </section>
+
+    <section class="sec vsec" id="sujet">
+      <div class="wrap vtext fade">
+        <h2 class="headline--md">Pourquoi ce sujet.</h2>
+        <p>Je joue, j'arbitre et j'entraîne au basket. Derrière chaque décision vidéo ou chaque statistique, il y a des données, des algorithmes et des applications : exactement mon futur métier.</p>
+        <p class="vq">Ma question : l'IA rend-elle le sport de haut niveau plus juste et plus performant, et à quel prix pour les athlètes ?</p>
+      </div>
+    </section>
+
+    <section class="sec sec--light vsec" id="themes">
+      <div class="wrap">
+        <h2 class="headline--md fade">Ce que j'en retiens.</h2>
+        <div class="vthemes">
+          <article class="fade"><h3>Arbitrage <span data-count-theme="arbitrage"></span></h3><p>À la Coupe du monde 2026, des caméras suivent ballon et joueurs 50 fois par seconde pour le hors-jeu semi-automatique, et le ballon officiel embarque un capteur à 500 Hz. En NBA, caméras et apprentissage automatique aident à juger les sorties de terrain.</p></article>
+          <article class="fade"><h3>Performance <span data-count-theme="performance"></span></h3><p>La FIFA fournit aux 48 sélections du Mondial un assistant IA d'analyse tactique et vidéo. En NBA, les caméras suivent 29 points d'articulation sur le corps de chaque joueur.</p></article>
+          <article class="fade"><h3>Santé <span data-count-theme="sante"></span></h3><p>Des clubs croisent charge physique, temps de jeu et antécédents médicaux pour repérer un risque de blessure avant qu'elle n'arrive.</p></article>
+          <article class="fade"><h3>Spectateurs <span data-count-theme="spectateurs"></span></h3><p>Avatars 3D des joueurs dans les ralentis, images stabilisées par l'IA. Aux JO d'hiver 2026, l'IA a aussi aidé à analyser les sauts en patinage artistique, sans remplacer les juges.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec vsec" id="fil">
+      <div class="wrap">
+        <h2 class="headline--md fade">Les derniers articles.</h2>
+        <p class="vintro">Collectés et triés automatiquement chaque matin. Les articles parus depuis votre dernière visite sont marqués « Nouveau ».</p>
+        <div class="vtools" id="feedTools">
+          <label>Thème <select id="themeSelect"><option value="">Tous les thèmes</option></select></label>
+          <input class="search" id="search" type="search" placeholder="Rechercher (NBA, VAR, blessure…)" aria-label="Rechercher un article">
+        </div>
+        <ol class="vlist" id="feed"><li class="feed-empty">Chargement des articles…</li></ol>
+        <div class="feed-more"><button class="btn btn--light" id="more" hidden>Voir plus d'articles</button></div>
+        <p class="vintro"><a class="orange" href="veille/feed.xml">S'abonner au flux RSS ›</a></p>
+      </div>
+    </section>
+
+    <section class="sec sec--light vsec" id="methode">
+      <div class="wrap vtext">
+        <h2 class="headline--md fade">Ma méthode.</h2>
+        <ol class="vsteps fade">
+          <li><b>Collecter.</b> Chaque matin, un script Python que j'ai écrit lance dix recherches Google Actualités, en français et en anglais.</li>
+          <li><b>Filtrer.</b> Il ne garde que les articles qui parlent à la fois de technologie et de sport, et retire les doublons et les sujets hors sujet (paris sportifs).</li>
+          <li><b>Classer.</b> Chaque article est rangé dans un thème : arbitrage, performance, santé ou spectateurs.</li>
+          <li><b>Publier.</b> GitHub Actions lance le script tous les jours vers 6 h et met à jour cette page et le flux RSS.</li>
+          <li><b>Lire et synthétiser.</b> Cette partie reste la mienne : je lis les articles, je recoupe avec les sources officielles (FIFA, CIO, ligues) et je mets à jour ma synthèse.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec vsec" id="limites">
+      <div class="wrap vtext">
+        <h2 class="headline--md fade">Les limites.</h2>
+        <ul class="vbullets fade">
+          <li><b>Données de santé :</b> qui stocke les données médicales des athlètes, et où ? Une fuite peut révéler une blessure.</li>
+          <li><b>Biais :</b> un modèle entraîné sur certains profils peut désavantager d'autres morphologies ou styles de jeu.</li>
+          <li><b>Responsabilité :</b> si une recommandation de l'IA mène à une blessure ou à une erreur d'arbitrage, qui est responsable ?</li>
+          <li><b>Inégalités :</b> ces outils coûtent cher, l'écart se creuse entre les grandes équipes et les autres.</li>
+        </ul>
+        <h3 class="subhead fade" style="margin-top:56px">Sources de la synthèse</h3>
+        <ul class="vbullets vbullets--small fade">
+          <li>Euronews, « Avatars d'IA et ballons intelligents dans les coulisses du Mondial 2026 high-tech de la FIFA », juin 2026</li>
+          <li>FIFA, « Hors-jeu, décisions d'arbitrage, caméras : les innovations de la Coupe du monde 2026 »</li>
+          <li>Associated Press, sur l'arbitrage automatisé en NBA, octobre 2025</li>
+          <li>Futura, « L'IA aux Jeux olympiques d'hiver : progrès historique ou piège pour le sport ? », février 2026</li>
+          <li>Fondation Jean-Jaurès, « IA, set et match ! Le sport à l'ère algorithmique », décembre 2026</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

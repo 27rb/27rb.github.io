@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Synthèse E5 · Farba Niang</title>
+  <meta name="claude:search" content="Tableau de synthèse de l'épreuve E5 du BTS SIO : liste des réalisations professionnelles en formation et en stage, leurs périodes et les compétences couvertes, filtrable par compétence, imprimable et exportable en CSV.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f56300'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="synthese">
+  <header id="gnav"></header>
+  <div class="lnav"><div class="wrap lnav__in"><span class="lnav__title">Synthèse E5</span><ul class="lnav__links"></ul></div></div>
+  <main>
+    <section class="sec sec--light">
+      <div class="wrap--wide">
+        <div class="page-hero fade" style="padding-top:0">
+          <h1 class="headline">Tableau de synthèse.</h1>
+          <p class="lead">Épreuve E5, BTS SIO option SLAM, session 2027. Toutes mes réalisations et les compétences qu'elles mettent en œuvre. Choisissez une compétence pour filtrer.</p>
+        </div>
+        <div class="chips" id="synthFilters"></div>
+        <div class="table-wrap fade"><table class="synth" id="synth"></table></div>
+        <p class="muted center" style="font-size:13px;margin-top:14px">* période supposée, à confirmer.</p>
+        <div class="actions"><button class="btn" id="print">Imprimer ou enregistrer en PDF</button><button class="btn btn--light" id="csv">Télécharger en CSV</button></div>
+      </div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

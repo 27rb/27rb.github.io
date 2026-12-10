@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compétences · Farba Niang</title>
+  <meta name="claude:search" content="Page Compétences du portfolio : niveaux de 1 à 4 par langage, outil, savoir-être et langue, avec logos, puis un tableau croisant les projets et les six compétences du bloc 1 du BTS SIO.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f56300'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="competences">
+  <header id="gnav"></header>
+  <div class="lnav"><div class="wrap lnav__in"><span class="lnav__title">Compétences</span><ul class="lnav__links"><li><a href="#niveaux">Niveaux</a></li><li><a href="#bloc1">Bloc 1</a></li><li><a href="#referentiel">Référentiel</a></li></ul></div></div>
+  <main>
+    <section class="sec sec--light" id="niveaux">
+      <div class="wrap">
+        <div class="page-hero fade" style="padding-top:0">
+          <h1 class="headline">Mes compétences.</h1>
+          <p class="lead">Chaque niveau va de 1 à 4 : notions, intermédiaire, opérationnel, confirmé.</p>
+        </div>
+        <div class="chips" role="group" aria-label="Catégorie">
+          <button class="chip is-active" data-tab="tech">Langages</button>
+          <button class="chip" data-tab="outils">Outils</button>
+          <button class="chip" data-tab="systemes">Systèmes et réseaux</button>
+          <button class="chip" data-tab="soft">Savoir-être</button>
+          <button class="chip" data-tab="langues">Langues</button>
+        </div>
+        <div class="skills" id="skills"></div>
+      </div>
+    </section>
+    <section class="sec" id="bloc1">
+      <div class="wrap">
+        <div class="sec__head fade">
+          <h2 class="headline">Bloc 1, projet par projet.</h2>
+          <p class="lead">Les six compétences du référentiel « Support et mise à disposition de services informatiques », et les projets où je les ai mises en œuvre.</p>
+        </div>
+        <div class="table-wrap fade" style="box-shadow:0 0 0 1px #e8e8ed"><table class="matrix" id="matrix"></table></div>
+      </div>
+    </section>
+    <section class="sec sec--light" id="referentiel">
+      <div class="wrap">
+        <div class="sec__head fade"><h2 class="headline--md">Le détail du référentiel.</h2></div>
+        <div class="refs" id="compDetails"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

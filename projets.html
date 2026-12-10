@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets · Farba Niang</title>
+  <meta name="claude:search" content="Page Projets du portfolio BTS SIO de Farba Niang : cartes de projets filtrables par domaine (développement, réseaux, cybersécurité, stage), chacune ouvrant une fiche détaillée avec contexte, rôle, technologies et documents.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f56300'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="projets">
+  <header id="gnav"></header>
+  <div class="lnav"><div class="wrap lnav__in"><span class="lnav__title">Projets</span><ul class="lnav__links"></ul></div></div>
+  <main>
+    <section class="sec sec--light">
+      <div class="wrap--wide">
+        <div class="page-hero fade" style="padding-top:0">
+          <h1 class="headline">Mes projets.</h1>
+          <p class="lead">En cours, en stage et en équipe. Filtrez par domaine, puis ouvrez une fiche pour voir le contexte, mon rôle, les outils et les traces.</p>
+        </div>
+        <div class="chips" role="group" aria-label="Filtrer les projets">
+          <button class="chip is-active" data-filter="all">Tous</button>
+          <button class="chip" data-filter="dev">Développement</button>
+          <button class="chip" data-filter="reseau">Réseaux et systèmes</button>
+          <button class="chip" data-filter="cyber">Cybersécurité</button>
+          <button class="chip" data-filter="stage">Stage</button>
+        </div>
+        <div class="projects" id="projectGrid"></div>
+      </div>
+    </section>
+    <dialog class="modal" id="modal" aria-label="Fiche projet">
+      <button class="modal__close" id="modalClose" aria-label="Fermer">×</button>
+      <div id="modalBody"></div>
+      <div class="modal__nav"><button id="prev">‹ Projet précédent</button><button id="next">Projet suivant ›</button></div>
+    </dialog>
+  </main>
+  <footer id="footer"></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
