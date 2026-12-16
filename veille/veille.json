@@ -1,8 +1,56 @@
 {
- "updated": "2026-12-14T22:11:50+00:00",
+ "updated": "2026-12-16T00:58:17+00:00",
  "topic": "L'IA et la technologie dans le sport de haut niveau",
- "new_today": 2,
+ "new_today": 6,
  "articles": [
+  {
+   "title": "Beyond the Pitch: How Sports Analytics Can Make Football More Sustainable",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sRU9ZbV82RDR5MGNoRTZOMnJnMUd4TUxuVTBnX0lNNlY0WFBnVDZnVG1lMThpTExsbmJmWEJuNWpZN0YtTGVnd1JlUGVpTTlkczYwTWNSNnVtWXVNb1lwUmM2QmVuMmNVN3ZJ?oc=5",
+   "source": "Impakter",
+   "date": "2026-12-15T23:02:05+00:00",
+   "lang": "en",
+   "theme": "autre"
+  },
+  {
+   "title": "Le challenge ou Football Video Support est-il l'avenir du VAR ?",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeUdrVmxvWUpyNmYyWV94VnIxbl92ZmlKcGVVV0U0YUg0cHdacEhnZThFT1VwUEVYWXBfRkZ3ZHFxWi1waE5uUVgtZS1GZDY5c1lzWUE4bEtBdHFZaEZqSi1ZdllVYmZVTW5Idl9SUEFEaVp1TzlQLVFFSUFRNVB6VE5NdlRoeFFyN3c1Q1liQVptQWx2SzBQOU1Bdy1uUUJmSzVrRm5iUjFWOW1KSkdod2k4akNwVXFlN2c?oc=5",
+   "source": "Eurosport",
+   "date": "2026-12-15T22:49:00+00:00",
+   "lang": "fr",
+   "theme": "arbitrage"
+  },
+  {
+   "title": "Omnisports. Analyse de données, adaptation des séances... l’IA peut-elle prévenir les blessures ?",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOC13VS1scEc1MVZMY1dSdWpkMFNLdVZkT3BSTVVfeXA2VEJDVnhGMHExN1NyelF6RmpfMldqM3BJanZpWTR1cVN4aFJ6eUh0MnA4WnFCTnVuZW5aOHItYlpyV2VJcnhLQXNWRl92UGNjTDRtUEl2b3lIX2RMWDNnNWJaZTRoVjdmZ2l5LWdHVGFjSzQ3aVI1cHo3VUE0TzZRVXlxYS1YX2NNY1pNcDY3NjFKVklLTjNmbWxoOHNR?oc=5",
+   "source": "Le Progrès",
+   "date": "2026-12-15T18:12:00+00:00",
+   "lang": "fr",
+   "theme": "sante"
+  },
+  {
+   "title": "Décryptage. Analyse de données, adaptation des séances... L’IA peut-elle prévenir les blessures dans le sport ?",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2hOSkRoY1NZN29sVGt6UThTbGJ6cjFwaXRoUzEwb2VyTVBnd044S3AzXzhOaUNSaGJwLW5BMTZ2b2NBdjF5X2Z5eThEQ2VtWHBsZUR4b1kzcFRlWGhDSWNld2JjQjNwVjBNNGRfVm92aTVlQ29oLWFqcHBkVHhXcGo1aGdmcFlqVUFfblJBVGg2ek1vMk9tTFNwVUFLVFgwTFNlSjZpd3AwU3JDZEFWTGIwa2N4emo2SkpYUHlyRVE?oc=5",
+   "source": "Le Dauphiné Libéré",
+   "date": "2026-12-15T18:11:32+00:00",
+   "lang": "fr",
+   "theme": "sante"
+  },
+  {
+   "title": "India’s Stupa Sports signs landmark partnership for AI-powered digital transformation of Badminton Europe",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1RSS0E1WHhGS2lnaUQwcVI4YVY0M09UY0FpX0xCU21ybFAtMWVKOFhhVjYwSGRxQmd6aXVCdm8wTkF2RVh1bDl4X0VJMXRjZ2x6c2dqNENCQTFiTTRKY3F3Y3hpZWtMaXExUnhMVkJYY3VvajI5em91aHh1YzdiSVQ1M3BlWFR2ZjNEd2JpWXh1WUJYbFBFeFdjazllcWhKTkdPVUJ2VQ?oc=5",
+   "source": "Passionate In Marketing",
+   "date": "2026-12-15T12:08:09+00:00",
+   "lang": "en",
+   "theme": "autre"
+  },
+  {
+   "title": "The Analytics Behind Athletics: Lehigh Launches New Sports Analytics Minor",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkZOM2djc3dfMGduRXFIUXc2bmdEOVcyZzltWHVQdDBJYUs1VEp2VDBUWlVFSmJuTUYyMGZXYWtISkh0RUNQT2l1ZF9LT2s3ZmpodldGWTFZamc2MlNBQWpQaUMyS2gzamQ2VnFEX2V1RUROQjR0eTluZUxHX2JJaGh5UGJTLUZ1NUMzeEFrT1Bab3c4V2NMSVBFaFpUZw?oc=5",
+   "source": "Lehigh University News",
+   "date": "2026-12-14T21:54:19+00:00",
+   "lang": "en",
+   "theme": "autre"
+  },
   {
    "title": "Le VAR a-t-il tué \"la joie du football\" ?",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGNaVFlicXNDMEJlUkdpTUpZVlRKd1lIdURnX3dwVE5ZN2d3dmxKLVQ3emdYb3VRRkFwM1I4UlJzRThHdWRFeW1zbTVDdDN2c2ltRzNnb2xndl93TDQ3WUpIWDhRYzc5TjlabHFJdTAzZjVtTDFhZlRCb0J0M1NnSTlYTFhwRnVuMzRDdy1SdUxsLVJtdks0VGRHUQ?oc=5",
