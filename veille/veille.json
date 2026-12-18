@@ -1,8 +1,24 @@
 {
- "updated": "2026-12-17T11:31:53+00:00",
+ "updated": "2026-12-18T11:03:01+00:00",
  "topic": "L'IA et la technologie dans le sport de haut niveau",
  "new_today": 3,
  "articles": [
+  {
+   "title": "OpEd: Using AI in a refereeing department: practice and the limits of responsibility",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSm5nS1ljYVU2MzFUeEZQNXpUSkVmY0RQTW1mTUFzbDJVN3ZLM3cxYjhGQ2VwS1dSamJUUjZteVZqc3JmbkszT29qUW5wQk5zaHFCbjhNQ1lBc2dlOENjRGdlZi1HR3FnSFYxT25SaHV6Q3E2NXpHcEJVRXRpSWhZZmZGbkZqcXkzY001ekpfSTA3bkpfSFZBUURJS1hBZDlWSHhzT25ONTJJQ1o0ZzVFRVhiTTBZMXJWYVF3OFpvVEdZZEYtOUdkWXlB?oc=5",
+   "source": "Inside World Football",
+   "date": "2026-12-18T04:04:00+00:00",
+   "lang": "en",
+   "theme": "arbitrage"
+  },
+  {
+   "title": "EXCLUSIVE: How Vanderbilt Football’s New AI Model Has Revolutionized Recruiting",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdF9TLTFhUDZyTklOZ1hBX25heVp2ZXRpWUV1Q0xqSTRKQ244WEluWVBXTDN0ZFZUc2o3cXlNaHlhRmkyQ2JMa25ncUs3U0I3Yzc0YkxhT29YV2dFODduVUppclNWblZDYmw5MEtsaGVDRFRxQ3BsWTRxZXB3UHlPVGV1ODdJRzBMa3N6Mms1RS1qNW1jR1dOdWx3OENxSmFDS3pIMk91M0lDZmhaTEZrOEJyM3k3UQ?oc=5",
+   "source": "Sports Illustrated",
+   "date": "2026-12-17T21:00:01+00:00",
+   "lang": "en",
+   "theme": "autre"
+  },
   {
    "title": "Intégrer la science et la technologie dans le sport de haut niveau.",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTVhZW5vOHptX0tfWWp1V1hSbzJMbzFfTG92NXg3eV9vYng5dUxtS3A2SjhvMnExQU9pMzRfOExLV01XM0tjNTVJclM4TkFnNHVsOThQSVRISmNKQVN3dVgyTHd6ZUVIN0VpS0xtU2g1dlZGWXU3aEFydHNTQ2xabjI4THl5alVaWUNzdnkwRQ?oc=5",
@@ -34,6 +50,14 @@
    "date": "2026-12-16T09:01:04+00:00",
    "lang": "en",
    "theme": "autre"
+  },
+  {
+   "title": "Optical Tracking, Expected Threat (xT) & Live Match Telemetry: Modern Football Analytics in 2026",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ljc3VzRnBmdGhPZWZIQVBOWGhJVF94RTg2UEFuWGVPV3lnR21vcUxZWHdxNnZBZm1GTVFtMlRyNVB0Yy1WVjJ2YTVpX2M2RURNR0tVRHJ4OTZneGRiaGxDVnJCbnNacUZJaGJwNlJGdUwyZTd6TTBHZEktZEROTmxncWtLdDB4RmFQVG5rRkZobEl6U0J4V3FBUm1JZ3VPZmJWWEU2eDBfb25zVTRn?oc=5",
+   "source": "The Grandstand",
+   "date": "2026-12-16T08:00:00+00:00",
+   "lang": "en",
+   "theme": "performance"
   },
   {
    "title": "Predicting Olympic medal outcomes in 1,011 elite athletes using multimodal machine learning",
