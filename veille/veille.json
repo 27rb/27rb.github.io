@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-22T12:30:26+00:00",
+ "updated": "2026-12-23T12:04:59+00:00",
  "topic": "L'IA et la technologie dans le sport de haut niveau",
- "new_today": 4,
+ "new_today": 3,
  "articles": [
+  {
+   "title": "Espanyol-Celta : erreur arbitrale et polémique sur la VAR",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTgtcTRNT0pYdjc0SmlWOWxlQnBTT2VTeGVLc0U3UHBsenNDRzNvMkhaVEtqYzdKcFZud2k2NjFnSUtZeG1hVnF6ME45c2VOTHE3OHZ2TzBvTDNqSnJQOUtZTThxYktLM0U5b3lQcUhyRm1XSEhEMVhmcDJjOW16eU1pQU1pX0ZOaTBFMG92Z2JvZjRLTXZuY3FCM1pnVEw1cGJ0bUg0TFJMTDFQRWw1ZE45MHVrNWs?oc=5",
+   "source": "KarloBag.eu",
+   "date": "2026-12-22T19:03:40+00:00",
+   "lang": "fr",
+   "theme": "arbitrage"
+  },
   {
    "title": "Croatia's PropsMadness raises €1.5M seed for sports analytics",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3M3MzRyVGthSlZpSEo2VHpJUS1aSFhzam1vaEtvZ3NuWTZEVktsbVI2RHVRTFg4LVowSjVITjVIRDNEVDVReXFaTDB5dmxQZHNwdFU1REZ6bkRCT1pJWWNHRXRuRHBaVlVZUEloYVFMSEhTR01URXljVUNscG5Zc1V1M2F6eG1ib0JrYjYwaG1jWkxaLThpWlFR?oc=5",
@@ -34,6 +42,14 @@
    "date": "2026-12-20T12:16:19+00:00",
    "lang": "fr",
    "theme": "autre"
+  },
+  {
+   "title": "Japan harnessing AI to enhance Olympic athletes' performance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWt0RFYySDlWYUVRTzdtbXRRRk5CalNoMVNuT3dRTjlnQUMyWEg5bGE4RHVWZ0NMd0UzZGUwSXExRUpIZUFDV2lJRjVHdVpBNkVzaWpVSnNaZkNKQ1d1YjNkY3VJS3A0cWVFZ1dnN2dLbV85WVNJaHU4cDZORXc3dURac3BJQWxaVEVEbzRONEJIdjh5bURlb25ERnBFeVk?oc=5",
+   "source": "Inside The Games",
+   "date": "2026-12-20T06:34:21+00:00",
+   "lang": "en",
+   "theme": "performance"
   },
   {
    "title": "Football focuses on marginal gains, but can AI unlock ‘99% of potential improvement’?",
@@ -530,6 +546,14 @@
    "date": "2026-11-28T08:00:00+00:00",
    "lang": "en",
    "theme": "sante"
+  },
+  {
+   "title": "VIDEO. \"Je n'ai jamais vu ça\"... En plein match, un spectateur entre sur le terrain en trotinette électrique sous les yeux sidérés des joueurs et de l'arbitre",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSVlfMm13Tm1EQS0yN2t5dllEODlyWDN1Zy1KNk9HbEdnaEpWTm02YmNha3pKczNTR3lPMnh3eEtNQTZVaEJwQnZGcTNLX25aaUVXR3FrOG10eTRYNEFFNzZ3czFqa2s0V3NnOV9TVlN2bDMybTAtSWF4UFVZUGdpeFREMFg5R2g4aThDd3pSRW9WendsNVA3YUVVZ2haS0NrSVdjODZCZENZaEpEeFk2RjluRkpvYUpJVk1kTU82UzZrSXRFQmtfdVJNZXNZSVFzLWFCSUNlcExGWUxJU3I0UDZpN21hZ2Q4Z0FpX1RzX3RnSHAzNHlJSDdVbUg4NmxMU0lIY2NxUkdpeXZQRTByYjJpNnZ4dWh6ZkVoN2xTWVgxMHZp?oc=5",
+   "source": "ladepeche.fr",
+   "date": "2026-11-28T08:00:00+00:00",
+   "lang": "fr",
+   "theme": "arbitrage"
   },
   {
    "title": "From wearable to smartphone camera: How apps will become the future of sports performance and development",
