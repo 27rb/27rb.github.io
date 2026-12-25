@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-24T12:14:21+00:00",
+ "updated": "2026-12-25T11:59:52+00:00",
  "topic": "L'IA et la technologie dans le sport de haut niveau",
- "new_today": 6,
+ "new_today": 5,
  "articles": [
+  {
+   "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNkNRdEc3Q1FNOGphNmNkTkZGb0FQZW9yVGhSOHJwM0FGZVJkajlBVG5admdBdE5VUlN5SmlQQjlOcmFZWm1Mak1rdElramF1T1MyWEFJbGVkeF9rcmlRd3QyUU1HbjFY?oc=5",
+   "source": "BBC",
+   "date": "2026-12-24T13:56:24+00:00",
+   "lang": "en",
+   "theme": "autre"
+  },
   {
    "title": "Five takeaways from our series on F1 and AI: What’s left for humans to decide?",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDBOR1A5ekJoZEE3MzBSb3lLbzBDajBBZ3FVcWdITFFHeG9SRF9GSThEQml5aUtIOTlra1NGTm5CT1oydXhoc0FlMXVwZjBzSlF3eG50TXgyUk9MM2tRa1ZDeUFjYjk1ekk4djZUNE5JNEtoLWJnSU1TeUdtQ3lZQXpkQUd1cHRpXzhCWFpR?oc=5",
@@ -50,6 +58,14 @@
    "date": "2026-12-21T07:01:48+00:00",
    "lang": "en",
    "theme": "autre"
+  },
+  {
+   "title": "Sam Altman wants a federal referee for AI’s biggest brains",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xek9xQVRVS1oyTFhHdUNMSnF4dm5TUi1XQ3dpWGZWQVdiWTZVSFN1d2J5aXRvT19FMmN2S0EwRWVYZw?oc=5",
+   "source": "Digg",
+   "date": "2026-12-20T23:05:30+00:00",
+   "lang": "en",
+   "theme": "arbitrage"
   },
   {
    "title": "Panne du VAR lors du match entre Hannover 96 et Kaiserslautern : près de neuf minutes d'arrêt et excuses de l'arbitre",
@@ -468,6 +484,14 @@
    "theme": "autre"
   },
   {
+   "title": "Referees' body admits VAR error over Gyokeres handball in City draw",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWxkbTNGMHZJbEJPM2dyR1JpeThZNnhyZ28wVDBrdFdLeXYzUTJ5R2dQcnYtRHUya3JNekY2NGE0bmZjTG80S3U4YnZhbm1sNnJ0MlNTeS1LY1QtOUtBV2xPbl9kSjcySzBjbE1NRVJaLXlaSHlZRFREZ3lyZG9LdG8ybktETnNEOXhSYkRXVTd1NTBoUktlVWRKVzcyQzg?oc=5",
+   "source": "Daily Voice Of Asia",
+   "date": "2026-12-03T11:48:46+00:00",
+   "lang": "en",
+   "theme": "arbitrage"
+  },
+  {
    "title": "Exclusive Interview - David Hicks, Co-Founder of Eyeball: Top Executive on the Future of Football Scouting Technology",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMXk2Q3NVQTZDdnhXeXRCclY5cmZVRlJHWUxFajVhemZXd3cxOHdNQmpPRzQwREJFbVRHYUw2N19FWlhkRWFyOUJSSzZHdE5MNUNRcjYxc2YzLWVJal9VODJ6RHJ5RUxyZXRHaGlxWHF6bmptY1FTa1ozV0hMQmkyb3pIX0xsYjlyUnlfU1NLaE1teUJFb2lZTzNQNkRNaXdST1VKUXJhN0g5OU1VbjkxWUFFTWZGM180aVhmdzQwUkVDOHk5OEJsRmVjeHctemQzTnd6dWJR?oc=5",
    "source": "World in Sport",
@@ -490,6 +514,14 @@
    "date": "2026-12-02T08:00:00+00:00",
    "lang": "en",
    "theme": "autre"
+  },
+  {
+   "title": "Stats Perform - Sports Data Behind Decisions",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Fd1BBRjVtU3AtRkU4UVVpYXFfNDhjUzBkbWVuWkYyMnNxNFNDLTdaMHU5QzdFb0ZGZlMxaFFFVndjOE14bFJDaA?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-02T08:00:00+00:00",
+   "lang": "en",
+   "theme": "performance"
   },
   {
    "title": "Promouvoir l'application de la technologie dans la médecine du sport au Vietnam",
@@ -599,6 +631,14 @@
    "title": "VIDEO. \"Je n'ai jamais vu ça\"... En plein match, un spectateur entre sur le terrain en trotinette électrique sous les yeux sidérés des joueurs et de l'arbitre",
    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSVlfMm13Tm1EQS0yN2t5dllEODlyWDN1Zy1KNk9HbEdnaEpWTm02YmNha3pKczNTR3lPMnh3eEtNQTZVaEJwQnZGcTNLX25aaUVXR3FrOG10eTRYNEFFNzZ3czFqa2s0V3NnOV9TVlN2bDMybTAtSWF4UFVZUGdpeFREMFg5R2g4aThDd3pSRW9WendsNVA3YUVVZ2haS0NrSVdjODZCZENZaEpEeFk2RjluRkpvYUpJVk1kTU82UzZrSXRFQmtfdVJNZXNZSVFzLWFCSUNlcExGWUxJU3I0UDZpN21hZ2Q4Z0FpX1RzX3RnSHAzNHlJSDdVbUg4NmxMU0lIY2NxUkdpeXZQRTByYjJpNnZ4dWh6ZkVoN2xTWVgxMHZp?oc=5",
    "source": "ladepeche.fr",
+   "date": "2026-11-28T08:00:00+00:00",
+   "lang": "fr",
+   "theme": "arbitrage"
+  },
+  {
+   "title": "Football africain : la VAR arrive dès les poules des deux coupes de clubs",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDVONmJTa19XNWxRa2F1YWo1QzRPakdMc3g0czlrQm5fdUVtMk1xOVphSFNmcXVRdHJYcnluajJUTVNPUUJDb2VXRWVLRk5jZjgyZUNEY2dGcmNsM2pobFZsbW5rVUtMZHV1bTVwNDFpbzIwaC1ZZ3hmZFNSdkRFMDZ4Z3FzRnpCeHIxc0ZoVjFPSWtNQUFZei13?oc=5",
+   "source": "Libnanews",
    "date": "2026-11-28T08:00:00+00:00",
    "lang": "fr",
    "theme": "arbitrage"
