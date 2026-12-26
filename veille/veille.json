@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-25T11:59:52+00:00",
+ "updated": "2026-12-26T11:31:19+00:00",
  "topic": "L'IA et la technologie dans le sport de haut niveau",
- "new_today": 5,
+ "new_today": 3,
  "articles": [
+  {
+   "title": "Stade Rochelais Basket : « J’ai fait en sorte de redevenir le Daniel Oladapo de la saison dernière », dit le Quimpérois, adversaire des Jaune et Noir",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHNBS0ZwdkpDam9aN0Q2dGtROFoxNVhkSU1wcTVGaXNFYUdaVndBcEwydmcwZVZqSndQaDJMbXdLOXppMjhDQ3RBN2k5bXlpMnBJQmZ3aHpXcXBMSW9DSkVnenBsT1dLb2FGTW1xTlRjV1dpS2VBd2Z1NVNseTdjdWJDNUlRQUNwbUp0U0pZQ0RZTmZlaVhYXzRR?oc=5",
+   "source": "Head Topics",
+   "date": "2026-12-26T06:05:00+00:00",
+   "lang": "fr",
+   "theme": "spectateurs"
+  },
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNkNRdEc3Q1FNOGphNmNkTkZGb0FQZW9yVGhSOHJwM0FGZVJkajlBVG5admdBdE5VUlN5SmlQQjlOcmFZWm1Mak1rdElramF1T1MyWEFJbGVkeF9rcmlRd3QyUU1HbjFY?oc=5",
@@ -10,6 +18,14 @@
    "date": "2026-12-24T13:56:24+00:00",
    "lang": "en",
    "theme": "autre"
+  },
+  {
+   "title": "OpenAI and Anthropic reportedly work on AI incident reporting. Who’s the referee?",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90QUFkUE9mWGxsMW5uMWVoMTU5ckR0YzVyOUJtUUpDSmZWWkktZWZlcmYzZnh6cE9xa254YUtMbXhqSUFv?oc=5",
+   "source": "Digg",
+   "date": "2026-12-24T08:00:00+00:00",
+   "lang": "en",
+   "theme": "arbitrage"
   },
   {
    "title": "Five takeaways from our series on F1 and AI: What’s left for humans to decide?",
@@ -98,6 +114,14 @@
    "date": "2026-12-20T05:01:17+00:00",
    "lang": "en",
    "theme": "autre"
+  },
+  {
+   "title": "This FIFA World Cup relies on thousands of workers who work on data annotation alongside AI.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTW1xblhPc19iekNlRzREX0lpeEVKdVpHNkNzWGpXRnpBVktJZVJ0d1VCbDFWd2ZOX21CUWRhNV9hNnM0ak43aDVNOVFtVEJkbm5GZXFDdXpIQ1NpVm94R0l0aDR0NmhmcFhhY00yN25MUGVoZGVZaUFFVU4tVDdmRlBSOWtsWkU?oc=5",
+   "source": "TechPana",
+   "date": "2026-12-19T08:41:20+00:00",
+   "lang": "en",
+   "theme": "performance"
   },
   {
    "title": "NBA et intelligence artificielle : les retransmissions de demain",
