@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T12:56:26+00:00",
+ "updated": "2027-01-01T13:28:46+00:00",
  "topic": "L'IA et la technologie dans le sport de haut niveau",
- "new_today": 3,
+ "new_today": 1,
  "articles": [
   {
    "title": "Collina on VAR: The Limits of Video Reviews in Football",
@@ -10,6 +10,14 @@
    "date": "2026-12-31T01:07:11+00:00",
    "lang": "en",
    "theme": "arbitrage"
+  },
+  {
+   "title": "\"Trois terrains de football qu'on mettrait l'un à côté de l'autre\" : le futur data center pour l'IA à Meudon suscite la controverse",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPeDlWTWVSUVVUUUc1aVNiU0NSU256ckNUUllpVjJTQ3oza1dNNXNyR2ZFR2tIMUNoOXlBZzA2Ui10eVk5aEphNUx3N2FyNVNuQW1SbjdxREh4SXkxVTFHbXBwdEtRdXFZUkZ1SHZFcVZmeVpGNHFHTmlJWmNRdG41bDZTbUZQYzY3S3BtZ2k3bk9SODNxeU83Q2Uza3k5WXNTend1UDV3bFlTanZmMTY5OXlITE9CdURzNXQ1THJ0WWpDTEFFLThwM25mWlMtaW1WSUZpYjFLRGVsQ3padlhLdDJxanRBeUNNSkM5ODJITXMxOXgzRGhqMVlKbUc1LXB3ajA2T1JLNVZqS0VxY2dmSUk4bEJQa0tfWUExbGdWQVROcVB2N3BzRjJZWVU5NGdQdmRzRURDRkg?oc=5",
+   "source": "France 3 Régions",
+   "date": "2026-12-30T16:19:29+00:00",
+   "lang": "fr",
+   "theme": "performance"
   },
   {
    "title": "Volpato, Neymar, Jorginho : les stars du football veulent leurs doubles numériques en IA",
